@@ -136,10 +136,12 @@ public class SimulatedDevice {
     // Boolean parameter configures retry behavior (false => no retry).
     client.open(false);
 
+    //C2D case
     // Register the cloud-to-device message callback.
     client.setMessageCallback(new CloudToDeviceMessageCallback(), null);
     System.out.println("Listening for cloud-to-device messages...");
 
+    //D2C case
     // Create new thread and start sending messages
 //    MessageSender sender = new MessageSender();
 //    ExecutorService executor = Executors.newFixedThreadPool(1);
