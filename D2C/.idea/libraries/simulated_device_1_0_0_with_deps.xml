@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="simulated-device-1.0.0-with-deps">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/target/simulated-device-1.0.0-with-deps.jar!/" />
+      <root url="jar://$PROJECT_DIR$/target/simulated-device-1.0.0-with-deps.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
