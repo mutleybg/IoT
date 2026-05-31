@@ -18,7 +18,7 @@ import java.util.concurrent.ExecutorService;
 
 public class SimulatedDevice {
   // The device connection string to authenticate the device with your IoT hub.
-  private static String connString = "REMOVED_CONNECTION_STRING";
+  private static String connString = System.getenv("CONN_STRING");
 
   // Using the MQTT protocol to connect to IoT Hub
   private static IotHubClientProtocol protocol = IotHubClientProtocol.MQTT;
@@ -125,6 +125,9 @@ public class SimulatedDevice {
 
 
   public static void main(String[] args) throws IOException, URISyntaxException, IotHubClientException {
+    if (connString == null || connString.trim().isEmpty()) {
+      throw new IllegalStateException("Environment variable CONN_STRING is not set.");
+    }
 
     // Connect to the IoT hub.
     client = new DeviceClient(connString, protocol);
