@@ -26,8 +26,7 @@ import java.util.concurrent.TimeUnit;
 
 public class SimulatedDevice {
   // The device connection string to authenticate the device with your IoT hub.
-//  private static String connString = System.getenv("CONN_STRING");
-  private static String connString = "HostName=penkanbg-test-iot.azure-devices.net;DeviceId=mytestdevice;SharedAccessKey=Zxr0dVm6jYBn2n9+OsWjXvOu0B1vhl2l7uJrVv0e0eA=";
+  private static String connString = System.getenv("CONN_STRING");
   private static String serviceConnString = System.getenv("SERVICE_CONN_STRING");
 
   // Using the MQTT protocol to connect to IoT Hub
